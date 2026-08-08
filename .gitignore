@@ -1,0 +1,35 @@
+# 機密設定，絕對不能進版控——Streamlit Cloud用「Secrets」設定頁面另外貼一份，
+# 本機開發則複製 .env.example 改名為 .env 自己填
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+api.txt
+*api_key*.txt
+*secret*.txt
+
+# 執行期間產生的本機狀態，每個環境（本機／雲端）應該各自獨立，不用同步進版控
+trading.db
+live_settings.json
+
+# 備份zip（本機用的快照備份，體積會一直增加，不需要放進repo）
+backup_*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# 編輯器/系統雜項檔
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 截圖/暫存輸出（開發過程中順手存的檔案，不是專案本身的一部分）
+螢幕擷取畫面*.png
+*.log

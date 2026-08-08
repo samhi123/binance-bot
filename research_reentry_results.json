@@ -1,0 +1,97 @@
+[
+  {
+    "name": "baseline（現況：純事件觸發）",
+    "total_return_pct": 2521.2532102213836,
+    "max_drawdown_pct": -28.80259242454002,
+    "num_trades": 6,
+    "win_rate_pct": 83.33333333333334,
+    "avg_bars_held": 20.0,
+    "quick_losers": 0,
+    "time_in_market_pct": 23.952095808383234
+  },
+  {
+    "name": "A_多頭排列狀態式補進場",
+    "total_return_pct": 349.5018681645026,
+    "max_drawdown_pct": -75.67284668744121,
+    "num_trades": 14,
+    "win_rate_pct": 35.714285714285715,
+    "avg_bars_held": 12.642857142857142,
+    "quick_losers": 1,
+    "time_in_market_pct": 35.32934131736527
+  },
+  {
+    "name": "B_歸隊補進場（漲回上次出場價）",
+    "total_return_pct": 1114.715106535068,
+    "max_drawdown_pct": -33.44136439341312,
+    "num_trades": 16,
+    "win_rate_pct": 37.5,
+    "avg_bars_held": 9.3125,
+    "quick_losers": 7,
+    "time_in_market_pct": 29.740518962075846
+  },
+  {
+    "name": "C_ATR追蹤補進場(2.5x ATR14)",
+    "total_return_pct": 825.5076154882149,
+    "max_drawdown_pct": -57.851724986699516,
+    "num_trades": 39,
+    "win_rate_pct": 38.46153846153847,
+    "avg_bars_held": 5.769230769230769,
+    "quick_losers": 16,
+    "time_in_market_pct": 44.91017964071856
+  },
+  {
+    "name": "C_ATR追蹤補進場(3.5x ATR14)",
+    "total_return_pct": 987.3099428925015,
+    "max_drawdown_pct": -57.851724986699516,
+    "num_trades": 39,
+    "win_rate_pct": 41.02564102564102,
+    "avg_bars_held": 5.794871794871795,
+    "quick_losers": 16,
+    "time_in_market_pct": 45.10978043912176
+  },
+  {
+    "name": "B2_窄化：僅固定停損後才歸隊",
+    "total_return_pct": 2521.2532102213836,
+    "max_drawdown_pct": -28.80259242454002,
+    "num_trades": 6,
+    "win_rate_pct": 83.33333333333334,
+    "avg_bars_held": 20.0,
+    "quick_losers": 0,
+    "time_in_market_pct": 23.952095808383234
+  },
+  {
+    "name": "B3_窄化+長期均線需上升趨勢",
+    "total_return_pct": 2521.2532102213836,
+    "max_drawdown_pct": -28.80259242454002,
+    "num_trades": 6,
+    "win_rate_pct": 83.33333333333334,
+    "avg_bars_held": 20.0,
+    "quick_losers": 0,
+    "time_in_market_pct": 23.952095808383234
+  },
+  {
+    "name": "D_加嚴長期均線濾網(僅策略進場路徑)",
+    "total_return_pct": 350.7359108984802,
+    "max_drawdown_pct": -20.9531536581648,
+    "num_trades": 5,
+    "win_rate_pct": 80.0,
+    "avg_bars_held": 14.4,
+    "quick_losers": 0,
+    "time_in_market_pct": 14.37125748502994
+  },
+  {
+    "name": "D_加嚴長期均線濾網(策略+額外規則都要)",
+    "total_return_pct": 350.7359108984802,
+    "max_drawdown_pct": -20.9531536581648,
+    "num_trades": 5,
+    "win_rate_pct": 80.0,
+    "avg_bars_held": 14.4,
+    "quick_losers": 0,
+    "time_in_market_pct": 14.37125748502994
+  },
+  {
+    "name": "buy_and_hold",
+    "total_return_pct": 312.7633664072162,
+    "max_drawdown_pct": -83.5130726627136
+  }
+]
